@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #10131c;
+  color: #f0f0f0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background-color: #181b2a;
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 16px;
+  font-size: 26px;
+  color: #ffffff;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-info {
+  background-color: #222539;
+  color: #f0f0f0;
+}
+
+.btn-info:hover {
+  background-color: #2a2e47;
+}
+
+.btn-register {
+  background-color: #1d6afe;
+  color: #fff;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn-register:hover {
+  background-color: #4786ff;
+}
+
+.language-switch {
+  margin: 16px 0;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.language-switch button {
+  background: none;
+  border: none;
+  color: #c0c0c0;
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.language-switch button:hover {
+  color: #ffffff;
+}
+
+.hidden-form {
+  margin-top: 24px;
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input[type="text"] {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background-color: #222539;
+  color: #f0f0f0;
+  width: 100%;
+}
+
+#result-message {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.rotate {
+  animation: rotate 1s linear infinite;
+}
+
+@keyframes rotate {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-dots::after {
+  display: inline-block;
+  content: '';
+  animation: dots 1s infinite steps(3);
+}
+
+.form-block {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
